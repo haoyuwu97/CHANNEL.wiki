@@ -5,26 +5,36 @@ up: "[[index_CHANNEL]]"
 
 # CHANNEL
 
-Welcome to the project wiki. This is an LLM-maintained knowledge base that grows as the project evolves.
+CHANNEL 接收分子 profiles/kernels，求解一维静电、离子输运和可选 redox，并可映射到器件电流代理。
 
-## Navigation
-
-- **[Index](index_CHANNEL)** — Full catalog of all wiki pages
-- **[Log](log_CHANNEL)** — Chronological record of wiki updates
+本 wiki 是研究记忆；阅读能力声明时，请同时查看[证据状态](Evidence-Status)，区分理论、已有代码与已验证结果。当前未入库可追溯的科学验证运行。
 
 ## Categories
 
-<!-- As top-level categories emerge in index_CHANNEL.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+### Source summaries
 
-*No categories yet. Add them here as the wiki grows.*
+- [README](CHANNEL-README) — 范围和运行入口。
+- [Theory vNext](CHANNEL-Theory-vNext) — 理论与设计目标。
+- [关键代码](CHANNEL-Code) — 实现地图。
 
-## Getting Started
+### Models and implementation
 
-Ask your LLM to ingest key project documents:
+- [Kernel 协议](Kernel-Protocol) — 单位与参考态。
+- [Closure A/B/C](Closure-Modes) — 模型选项。
+- [连续介质求解器](Continuum-Solvers) — 数值方法与待核验差距。
 
-> "Read the README and any key docs, then build out the wiki with concept pages, entity pages, and cross-references."
+### Evidence and verification
 
-See [SCHEMA](SCHEMA_CHANNEL) for wiki conventions and maintenance workflows.
+- [证据状态](Evidence-Status) — 优先阅读的研究基线。
+- [验证与输出](Verification-And-Outputs) — 如何解读检查结果。
+
+### Wiki conventions
+
+- [Schema](SCHEMA_CHANNEL) — 维护规则。
+- [日志](log_CHANNEL) — 更新历史。
+
+## Navigation
+
+[索引](index_CHANNEL)包含全部页面，包括[Redox 模型](Redox-Model)。SAI fellowship 的具体 proposal 和验收标准尚未入库。
+
+See also: [索引](index_CHANNEL), [证据状态](Evidence-Status).
