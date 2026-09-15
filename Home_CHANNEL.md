@@ -5,7 +5,7 @@ up: "[[index_CHANNEL]]"
 
 # CHANNEL
 
-CHANNEL 接收分子 profiles/kernels，求解一维静电、离子输运和可选 redox，并可映射到器件电流代理。
+CHANNEL 接收分子 profiles/kernels，求解一维静电、离子输运和可选 redox，并可映射到器件电流代理。用户于 2026-09-15 明确所有 AI 相关组件归 CHANNEL，且 CHANNEL 与 PILOTS 均须支持无 AI 独立运行；见[架构决定](Standalone-And-AI-Architecture)。
 
 本 wiki 是研究记忆；阅读能力声明时，请同时查看[证据状态](Evidence-Status)，区分理论、已有代码与已验证结果。当前未入库可追溯的科学验证运行。
 
@@ -32,6 +32,12 @@ CHANNEL 接收分子 profiles/kernels，求解一维静电、离子输运和可�
 
 - [Schema](SCHEMA_CHANNEL) — 维护规则。
 - [日志](log_CHANNEL) — 更新历史。
+
+
+### Architecture and integration
+
+- [两包独立与 AI 归属](Standalone-And-AI-Architecture) — 用户明确：AI 全部归 CHANNEL，两包均须支持无 AI 独立运行。
+- [PILOTS 接口契约](PILOTS-CHANNEL-Interface) — 具名数据列、单位、参考态和非 AI 串联的验收边界。
 
 ## Navigation
 

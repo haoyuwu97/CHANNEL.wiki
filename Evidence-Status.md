@@ -42,6 +42,12 @@ source:
 5. **模型输入边界：** 未自动校验 reservoir 锚点/h≤1，extra 可在 A 生效，constant kernels 可忽略 C 输入文件。见[Kernel 协议](Kernel-Protocol)和[闭合模式](Closure-Modes)。
 6. **“通过”语义：** CLI exit 0 不保证收敛或 verify 通过，C 的 energy_ok=true 表示 N/A，动态终态的稳态壳元数据不能充当验证。见[验证与输出](Verification-And-Outputs)。
 
+## 2026-09-15 架构澄清
+
+用户明确所有 AI 相关组件归 CHANNEL，PILOTS 与 CHANNEL 要无缝衔接，同时两个 package 均能不使用 AI 独立运行。见[架构决定](Standalone-And-AI-Architecture)与[接口契约](PILOTS-CHANNEL-Interface)。这更新职责边界，不把计划或未纳入当前源码的 AI 组件标记为验证完成；上方 2026-09-14 的代码审查结论仍保留其版本范围。
+
+PILOTS 侧已建立独立的[证据状态页](https://github.com/haoyuwu97/PILOTS/wiki/Evidence-Status)。SAI 中的 AI 工作是 CHANNEL 的可选内部能力，不再描述成必须另建的第三个 package。
+
 ## 对 SAI fellowship 的使用边界
 
 用户已说明 CHANNEL 对应 SAI fellowship 项目；当前材料未提供 proposal、fellowship 正式名称/要求、里程碑或实验数据。可据此描述“已建立的研究代码和待验证模型”，不可推断项目验收完成、创新性已证实或器件预测已验证。

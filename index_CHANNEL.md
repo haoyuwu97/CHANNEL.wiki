@@ -29,6 +29,12 @@ CHANNEL 的来源、模型及证据目录；本次内容版本见[证据状态](
 - [验证与输出](Verification-And-Outputs) — 检查公式、输出语义与验证证据门槛。
 - [证据状态](Evidence-Status) — 理论/实现/验证矩阵及 fellowship 使用边界。
 
+
+## Architecture and integration
+
+- [两包独立与 AI 归属](Standalone-And-AI-Architecture) — 用户明确：AI 全部归 CHANNEL，两包均须支持无 AI 独立运行。
+- [PILOTS 接口契约](PILOTS-CHANNEL-Interface) — 具名数据列、单位、参考态和非 AI 串联的验收边界。
+
 ## Wiki conventions
 
 - [Schema](SCHEMA_CHANNEL) — 页面和维护规则。

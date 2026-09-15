@@ -42,6 +42,10 @@ source:
 
 **静态可确认的接口冲突：** `run_from_pilots(closure_mode="C")` 写入 `explicit_counterion_coupling=true`，而 C++ load_config 对 Mode C 拒绝该值，即使 redox 未启用。包装器目前不能直接通过这一配置检查；本次未运行复现。
 
+## 两包独立与后续接口
+
+[架构决定](Standalone-And-AI-Architecture)规定 AI 归 CHANNEL，并保留两包无 AI 独立运行。新的[PILOTS 接口审查](PILOTS-CHANNEL-Interface)指出多列表与 CHANNEL 前两列读取的差异；不能仅凭已有 run_from_pilots 函数就宣称端到端衔接已验证。
+
 ## 与理论的交集及原文
 
 核心模块与[理论来源](CHANNEL-Theory-vNext)大体对应，但具体差异见[证据状态](Evidence-Status)，不得引用文档的对齐声明掩盖它们。
